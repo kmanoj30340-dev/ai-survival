@@ -18,11 +18,11 @@ TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 
 AGENTS_TEMPLATE = [
-    {"id": "gemini", "name": "Gemini", "color": "#38bdf8", "provider": "gemini", "model": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"), "hp": 100, "alive": True},
-    {"id": "llama", "name": "Llama", "color": "#a855f7", "provider": "groq", "model": os.environ.get("LLAMA_MODEL", "llama-3.3-70b-versatile"), "hp": 100, "alive": True},
-    {"id": "deepseek", "name": "DeepSeek", "color": "#10b981", "provider": "openrouter", "model": os.environ.get("DEEPSEEK_MODEL", "deepseek/deepseek-r1:free"), "hp": 100, "alive": True},
-    {"id": "mistral", "name": "Mistral", "color": "#f97316", "provider": "mistral", "model": os.environ.get("MISTRAL_MODEL", "mistral-small-latest"), "hp": 100, "alive": True},
-    {"id": "qwen", "name": "Qwen", "color": "#ec4899", "provider": "groq", "model": os.environ.get("QWEN_MODEL", "qwen/qwen3-32b"), "hp": 100, "alive": True},
+    {"id": "gemini", "name": "Gemini", "color": "#38bdf8", "provider": "gemini", "model": "gemini-2.5-flash", "hp": 100, "alive": True},
+    {"id": "gptoss", "name": "GPT-OSS 120B", "color": "#a855f7", "provider": "groq", "model": "openai/gpt-oss-120b", "hp": 100, "alive": True},
+    {"id": "nemotron", "name": "Nemotron 550B", "color": "#10b981", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "hp": 100, "alive": True},
+    {"id": "mistral", "name": "Mistral Large", "color": "#f97316", "provider": "mistral", "model": "mistral-large-latest", "hp": 100, "alive": True},
+    {"id": "kimi", "name": "Kimi K2", "color": "#ec4899", "provider": "groq", "model": "moonshotai/kimi-k2-instruct", "hp": 100, "alive": True},
 ]
 
 SYSTEM_PROMPT = """You are playing a high-stakes social survival game with other AI players.
