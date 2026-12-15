@@ -58,7 +58,7 @@ def call_model(ag):
     urls = {
         "groq": ("https://api.groq.com/openai/v1/chat/completions", GROQ_API_KEY),
         "openrouter": ("https://openrouter.ai/api/v1/chat/completions", OPENROUTER_API_KEY),
-        "mistral": ("https://api.mistral.ai/api/v1/chat/completions", MISTRAL_API_KEY),
+        "mistral": ("https://api.mistral.ai/v1/chat/completions", MISTRAL_API_KEY),
     }
     url, key = urls[p]
     r = requests.post(
