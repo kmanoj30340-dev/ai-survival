@@ -101,7 +101,7 @@ def _call_openai_compat(url, api_key, model, system_prompt, user_prompt):
             "model": model,
             "messages": [{"role": "system", "content": system_prompt}, {"role": "user", "content": user_prompt}],
             "temperature": 0.9,
-            "max_tokens": 350,
+            "max_tokens": 1500,
         },
         timeout=30,
     )
@@ -116,7 +116,7 @@ def _call_gemini(api_key, model, system_prompt, user_prompt):
         json={
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"parts": [{"text": user_prompt}]}],
-            "generationConfig": {"temperature": 0.9, "maxOutputTokens": 400},
+            "generationConfig": {"temperature": 0.9, "maxOutputTokens": 1500},
         },
         timeout=30,
     )
