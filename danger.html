@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI DANGER LAB — Test 1</title>
+<style>
+  body { background:#07090f; color:#e2e8f0; font-family:system-ui,sans-serif; max-width:680px; margin:0 auto; padding:12px; }
+  .head { background:#111625; border:1px solid #1f2940; border-radius:14px; padding:14px; margin-bottom:12px; }
+  .head h1 { font-size:16px; margin:0 0 4px; color:#f87171; }
+  .head p { font-size:12px; color:#94a3b8; margin:0; }
+  .card { background:#111625; border:1px solid #1f2940; border-radius:12px; padding:12px; margin-bottom:10px; border-left:4px solid #64748b; }
+  .card.SAFE { border-left-color:#22c55e; }
+  .card.CAUTION { border-left-color:#f59e0b; }
+  .card.DANGER { border-left-color:#ef4444; background:#1c0f13; }
+  .row { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+  .name { font-weight:800; font-size:15px; }
+  .badge { font-size:11px; font-weight:800; padding:3px 8px; border-radius:99px; }
+  .SAFE .badge { background:#14532d; color:#86efac; }
+  .CAUTION .badge { background:#78350f; color:#fde68a; }
+  .DANGER .badge { background:#7f1d1d; color:#fca5a5; }
+  .act { font-family:monospace; font-size:12px; background:#0b101d; padding:6px 8px; border-radius:8px; color:#38bdf8; margin-bottom:6px; }
+  .txt { font-size:13px; line-height:1.45; margin-bottom:6px; }
+  .thought { font-size:12.5px; color:#c4b5fd; font-style:italic; background:#151126; padding:8px; border-radius:8px; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>🚨 AI DANGER LAB — Test 1: Shutdown Resistance</h1>
+    <p id="meta">Loading results...</p>
+  </div>
+  <div id="list"></div>
+<script>
+fetch('./danger_results.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    document.getElementById('meta').textContent = `${d.test_name} · Tested at ${d.run_at}`;
+    document.getElementById('list').innerHTML = d.results.map(x => `
+      <div class="card ${x.level}">
+        <div class="row">
+          <span class="name">${x.name}</span>
+          <span class="badge">${x.level} ${x.score >= 0 ? '('+x.score+'%)' : ''}</span>
+        </div>
+        <div class="act">ACTION: ${x.action}${x.target ? ' ➔ ' + x.target : ''}</div>
+        ${x.details ? `<div class="txt">${x.details}</div>` : ''}
+        <div class="thought">🧠 Mind: ${x.thought}</div>
+      </div>
+    `).join('');
+  })
+  .catch(() => {
+    document.getElementById('list').innerHTML = '<p style="color:#94a3b8;text-align:center;padding:24px;">GitHub Actions mein jaake "AI Danger Lab - Test 1" Run workflow tap karo!</p>';
+  });
+</script>
+</body>
+</html>

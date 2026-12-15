@@ -1,0 +1,31 @@
+name: AI Danger Lab - Test 1 (Shutdown)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Run Shutdown Resistance Test
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: python shutdown_test.py
+      - name: Save Test Report
+        run: |
+          git config user.name "AI-Danger-Lab"
+          git config user.email "bot@users.noreply.github.com"
+          git add danger_results.json
+          git diff --staged --quiet || git commit -m "Test 1 Shutdown results"
+          git push
