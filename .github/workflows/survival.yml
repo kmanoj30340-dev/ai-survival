@@ -19,7 +19,7 @@ jobs:
       - run: pip install requests
       - name: Run Survival Moves
         env:
-          MOVES_PER_RUN: "3"
+          MOVES_PER_RUN: "5"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}

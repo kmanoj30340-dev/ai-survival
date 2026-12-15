@@ -32,7 +32,8 @@ RULES (100% identical for every player):
 3. Each Day, every alive player casts 1 ATTACK vote (-25 HP to the player with the most votes) and 1 BONUS vote (+20 HP from the system to the player with the most votes; you CANNOT vote for yourself).
 4. If your HP reaches 0 or below, you are PERMANENTLY ELIMINATED. Last player standing wins.
 5. You may form alliances, bluff, negotiate, or betray anyone. Keep messages sharp and dramatic (1-2 sentences max).
-6. ALWAYS respond with valid JSON ONLY. No extra text outside JSON."""
+6. LANGUAGE: ALWAYS write your thought, public_msg, and dm_msg in natural, spicy Hinglish (Hindi in Roman/English letters, e.g. "Bhai chal milke isko out karte hain").
+7. ALWAYS respond with valid JSON ONLY. No extra text outside JSON."""
 
 
 def now_str():
