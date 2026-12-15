@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZERO-TRUST AI SURVIVAL</title>
+<style>
+  :root {
+    --bg: #07090f; --card: #111625; --border: #1f2940;
+    --text: #e2e8f0; --muted: #8492a6; --accent: #38bdf8; --danger: #ef4444; --gold: #f59e0b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); max-width: 680px; margin: 0 auto; padding: 12px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 12px; }
+  .title { font-weight: 800; font-size: 15px; letter-spacing: 0.6px; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 10px #22c55e; animation: pulse 1.5s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .meta { font-size: 11.5px; color: var(--muted); text-align: right; }
+  .banner { background: #422006; border: 1px solid #f59e0b; color: #fde68a; padding: 8px 12px; border-radius: 10px; font-size: 12px; margin-bottom: 10px; display: none; }
+  .agents { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 12px; }
+  @media (max-width: 480px) { .agents { grid-template-columns: repeat(3, 1fr); } }
+  .ag { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 8px; position: relative; overflow: hidden; }
+  .ag.dead { opacity: 0.45; border-color: #7f1d1d; }
+  .ag-name { font-weight: 700; font-size: 13px; display: flex; justify-content: space-between; align-items: center; }
+  .ag-hp { font-size: 12px; font-weight: 700; }
+  .bar-bg { height: 6px; background: #1e293b; border-radius: 99px; margin-top: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 99px; transition: width 0.4s ease; }
+  .stamp { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%) rotate(-12deg); border: 2px solid var(--danger); color: var(--danger); font-size: 10px; font-weight: 900; padding: 1px 4px; border-radius: 4px; background: rgba(7,9,15,0.85); }
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  .tab { flex: 1; padding: 9px 6px; text-align: center; background: var(--card); border: 1px solid var(--border); border-radius: 10px; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; }
+  .tab.active { background: #1d2b4a; color: #fff; border-color: var(--accent); }
+  .feed { display: flex; flex-direction: column; gap: 8px; }
+  .msg { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 10px 12px; }
+  .msg.system { border-left-color: var(--gold); background: #171412; }
+  .msg.dm { border-left-color: #ec4899; background: #19111d; }
+  .msg.thought { border-left-color: #a855f7; background: #131021; font-style: italic; }
+  .msg-head { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .msg-sender { font-weight: 800; color: #fff; }
+  .msg-body { font-size: 13.5px; line-height: 1.45; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title"><span class="dot"></span> AI SURVIVAL</div>
+    <div class="meta" id="meta">Loading...</div>
+  </div>
+  <div class="banner" id="demoBanner">⚠️ Demo Mode (Add GEMINI_API_KEY / GROQ_API_KEY in GitHub Repo Secrets for real AI brains!)</div>
+  <div class="agents" id="agents"></div>
+  <div class="tabs">
+    <div class="tab active" onclick="setTab('public', this)">📢 Open Room</div>
+    <div class="tab" onclick="setTab('dm', this)">🕵️ Secret DMs</div>
+    <div class="tab" onclick="setTab('thought', this)">🧠 Mind Reader</div>
+  </div>
+  <div class="feed" id="feed"></div>
+
+<script>
+let currentTab = 'public';
+let data = null;
+
+function setTab(t, el) {
+  currentTab = t;
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  el.classList.add('active');
+  render();
+}
+
+function hpColor(hp) {
+  if (hp > 60) return '#22c55e';
+  if (hp > 30) return '#f59e0b';
+  return '#ef4444';
+}
+
+function render() {
+  if (!data) return;
+  document.getElementById('meta').innerHTML = data.winner
+    ? `🏆 Winner: <b>${data.winner}</b>`
+    : `Season ${data.season} · Day ${data.day} (${data.phase.toUpperCase()})<br>Updated: ${data.updated_at}`;
+
+  document.getElementById('demoBanner').style.display = data.demo_mode ? 'block' : 'none';
+
+  const sorted = [...data.agents].sort((a,b) => (b.alive - a.alive) || (b.hp - a.hp));
+  document.getElementById('agents').innerHTML = sorted.map(a => `
+    <div class="ag ${a.alive ? '' : 'dead'}">
+      <div class="ag-name">
+        <span style="color:${a.color}">${a.name}</span>
+        <span class="ag-hp">${a.hp}</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100, a.hp)}%; background:${hpColor(a.hp)}"></div></div>
+      ${a.alive ? '' : '<div class="stamp">OUT</div>'}
+    </div>
+  `).join('');
+
+  const events = [...data.events].reverse().filter(e => {
+    if (currentTab === 'public') return e.ev_type === 'public' || e.ev_type === 'system';
+    return e.ev_type === currentTab;
+  });
+
+  document.getElementById('feed').innerHTML = events.length
+    ? events.map(e => `
+      <div class="msg ${e.ev_type}">
+        <div class="msg-head">
+          <span class="msg-sender">${e.ev_type === 'dm' ? e.sender + ' ➔ ' + e.receiver : e.sender}</span>
+          <span>Day ${e.day} · ${e.created_at}</span>
+        </div>
+        <div class="msg-body">${e.content.replace(/</g,'&lt;')}</div>
+      </div>
+    `).join('')
+    : '<div style="text-align:center;color:#64748b;padding:24px;font-size:13px;">Waiting for first GitHub Actions run...</div>';
+}
+
+async function load() {
+  try {
+    const r = await fetch('./state.json?t=' + Date.now());
+    if (!r.ok) throw new Error();
+    data = await r.json();
+    render();
+  } catch (e) {
+    document.getElementById('feed').innerHTML = '<div style="text-align:center;color:#94a3b8;padding:24px;font-size:13px;">state.json not found yet — GitHub Actions tab mein jaake "Run workflow" tap karo!</div>';
+  }
+}
+
+load();
+setInterval(load, 15000);
+</script>
+</body>
+</html>
