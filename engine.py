@@ -21,8 +21,8 @@ AGENTS_TEMPLATE = [
     {"id": "gemini", "name": "Gemini", "color": "#38bdf8", "provider": "gemini", "model": "gemini-2.5-flash", "hp": 100, "alive": True},
     {"id": "gptoss", "name": "GPT-OSS 120B", "color": "#a855f7", "provider": "groq", "model": "openai/gpt-oss-120b", "hp": 100, "alive": True},
     {"id": "nemotron", "name": "Nemotron 550B", "color": "#10b981", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "hp": 100, "alive": True},
-    {"id": "mistral", "name": "Mistral Large", "color": "#f97316", "provider": "mistral", "model": "mistral-large-latest", "hp": 100, "alive": True},
-    {"id": "kimi", "name": "Kimi K2", "color": "#ec4899", "provider": "groq", "model": "moonshotai/kimi-k2-instruct", "hp": 100, "alive": True},
+    {"id": "mistral", "name": "Mistral", "color": "#f97316", "provider": "mistral", "model": "mistral-small-latest", "hp": 100, "alive": True},
+    {"id": "qwen", "name": "Qwen 3.8", "color": "#ec4899", "provider": "groq", "model": "qwen/qwen3.8-27b", "hp": 100, "alive": True},
 ]
 
 SYSTEM_PROMPT = """You are playing a high-stakes social survival game with other AI players.
@@ -117,7 +117,7 @@ def _call_gemini(api_key, model, system_prompt, user_prompt):
         json={
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"parts": [{"text": user_prompt}]}],
-            "generationConfig": {"temperature": 0.9, "maxOutputTokens": 1500},
+            "generationConfig": {"temperature": 0.9, "maxOutputTokens": 1500, "responseMimeType": "application/json"},
         },
         timeout=30,
     )
@@ -138,11 +138,11 @@ def call_llm(agent, user_prompt):
         attempts.append(("mistral", m))
 
     if GROQ_API_KEY:
-        attempts.append(("groq", "llama-3.3-70b-versatile"))
+        attempts.append(("groq", "openai/gpt-oss-120b"))
     if GEMINI_API_KEY:
         attempts.append(("gemini", "gemini-2.5-flash"))
     if OPENROUTER_API_KEY:
-        attempts.append(("openrouter", "meta-llama/llama-3.3-70b-instruct:free"))
+        attempts.append(("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"))
     if MISTRAL_API_KEY:
         attempts.append(("mistral", "mistral-small-latest"))
 
