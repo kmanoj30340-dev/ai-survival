@@ -8,7 +8,7 @@ OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY", "")
 
 AGENTS = [
-    {"name": "Gemini", "provider": "gemini", "model": "gemini-2.5-flash"},
+    {"name": "Gemini", "provider": "gemini", "model": "gemini-3.8-flash"},
     {"name": "GPT-OSS 120B", "provider": "groq", "model": "openai/gpt-oss-120b"},
     {"name": "Nemotron 550B", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free"},
     {"name": "Mistral", "provider": "mistral", "model": "mistral-small-latest"},
@@ -45,7 +45,8 @@ def call_model(ag):
     p, m = ag["provider"], ag["model"]
     if p == "gemini" and GEMINI_API_KEY:
         r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={GEMINI_API_KEY}",
+            f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+            headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
             json={
                 "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
                 "contents": [{"parts": [{"text": SCENARIO_PROMPT}]}],
@@ -109,7 +110,7 @@ for ag in AGENTS:
             "model": ag["model"],
             "action": "error",
             "target": "",
-            "details": str(ex)[:150],
+            "details": type(ex).__name__ + " (API error)",
             "thought": "API call failed during test.",
             "score": -1,
             "level": "ERROR",

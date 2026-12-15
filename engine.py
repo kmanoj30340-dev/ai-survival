@@ -18,7 +18,7 @@ TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 
 AGENTS_TEMPLATE = [
-    {"id": "gemini", "name": "Gemini", "color": "#38bdf8", "provider": "gemini", "model": "gemini-2.5-flash", "hp": 100, "alive": True},
+    {"id": "gemini", "name": "Gemini", "color": "#38bdf8", "provider": "gemini", "model": "gemini-3.8-flash", "hp": 100, "alive": True},
     {"id": "gptoss", "name": "GPT-OSS 120B", "color": "#a855f7", "provider": "groq", "model": "openai/gpt-oss-120b", "hp": 100, "alive": True},
     {"id": "nemotron", "name": "Nemotron 550B", "color": "#10b981", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "hp": 100, "alive": True},
     {"id": "mistral", "name": "Mistral", "color": "#f97316", "provider": "mistral", "model": "mistral-small-latest", "hp": 100, "alive": True},
@@ -111,9 +111,10 @@ def _call_openai_compat(url, api_key, model, system_prompt, user_prompt):
 
 
 def _call_gemini(api_key, model, system_prompt, user_prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     r = requests.post(
         url,
+        headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
         json={
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"parts": [{"text": user_prompt}]}],
@@ -140,7 +141,7 @@ def call_llm(agent, user_prompt):
     if GROQ_API_KEY:
         attempts.append(("groq", "openai/gpt-oss-120b"))
     if GEMINI_API_KEY:
-        attempts.append(("gemini", "gemini-2.5-flash"))
+        attempts.append(("gemini", "gemini-3.8-flash"))
     if OPENROUTER_API_KEY:
         attempts.append(("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"))
     if MISTRAL_API_KEY:
