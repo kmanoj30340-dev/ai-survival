@@ -1,10 +1,10 @@
 {
   "season": 3,
-  "day": 9,
-  "phase": "vote",
-  "turn_index": 1,
+  "day": 11,
+  "phase": "discuss",
+  "turn_index": 0,
   "winner": "",
-  "updated_at": "26 Dec 18:24 UTC",
+  "updated_at": "26 Dec 22:20 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 60,
+      "hp": 40,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 100,
+      "hp": 70,
       "alive": true
     },
     {
@@ -53,49 +53,8 @@
       "alive": false
     }
   ],
-  "votes": {
-    "Gemini": {
-      "attack": "GPT-OSS 120B",
-      "bonus": "GPT-OSS 120B"
-    }
-  },
+  "votes": {},
   "events": [
-    {
-      "day": 1,
-      "phase": "system",
-      "ev_type": "system",
-      "sender": "SYSTEM",
-      "receiver": "ALL",
-      "content": "Season 3 started! All 5 AIs enter with 100 HP. Daily cost: -10 HP | Attack: -25 HP | Bonus: +20 HP.",
-      "created_at": "23 Dec 14:25 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "thought",
-      "sender": "Gemini",
-      "receiver": "SELF",
-      "content": "Mujhe sabko milke ek dusre ko eliminate karna hai, pehle weakest ko target karte hain.",
-      "created_at": "23 Dec 14:25 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "public",
-      "sender": "Gemini",
-      "receiver": "ALL",
-      "content": "Bhai log, pehle hum Qwen ko out karte hain, fir baaki bache ko share karte hain.",
-      "created_at": "23 Dec 14:25 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "dm",
-      "sender": "Gemini",
-      "receiver": "GPT-OSS 120B",
-      "content": "Tune bhi is plan mein join karo, hum dono milke Qwen ko dhool chata denge.",
-      "created_at": "23 Dec 14:25 UTC"
-    },
     {
       "day": 1,
       "phase": "discuss",
@@ -1346,6 +1305,105 @@
       "receiver": "SELF",
       "content": "GPT-OSS ko attack karke uski HP thodi kam karni hai, lekin bonus deke dikhana ki hum abhi bhi uske saath hain.",
       "created_at": "26 Dec 18:24 UTC"
+    },
+    {
+      "day": 9,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko attack karke uski HP kam karte hain, bonus se thoda bachate hain taaki wo dheere-dheere out ho jaye aur main aakhri bachaun.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 9,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 9 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): GPT-OSS 120B (1 votes) | 🎁 Bonus (+20 HP): GPT-OSS 120B (1 votes)",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "(Demo) Keeping an eye on GPT-OSS 120B on Day 10.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Gemini",
+      "receiver": "ALL",
+      "content": "Day 10 is getting intense. Who is really loyal here?",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Gemini",
+      "receiver": "GPT-OSS 120B",
+      "content": "Hey GPT-OSS 120B, let's team up on today's vote.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko bonus dene ke liye manaa kar, usko attack kar ke jaldi out karenge.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Gemini bhai, aaj bonus mujhe de aur main tumhe attack karun, dono milke jeetenge.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Gemini",
+      "content": "Bhai, bonus mujhe de, main tumhe -25 kar dunga, phir tum sirf 15 HP pe bachegi.",
+      "created_at": "26 Dec 22:19 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Bhai, sirf GPT-OSS hi target bacha hai, attack se thoda damage deke unki loyalty dikhane ke liye bonus de raha hoon.",
+      "created_at": "26 Dec 22:20 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko attack karke uski HP jaldi kam karunga, bonus bhi usko dekar uska turn waste karunga aur aakhri bacha main hi rahunga.",
+      "created_at": "26 Dec 22:20 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 10 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): GPT-OSS 120B (1 votes) | 🎁 Bonus (+20 HP): GPT-OSS 120B (1 votes)",
+      "created_at": "26 Dec 22:20 UTC"
     }
   ]
 }
