@@ -1,10 +1,10 @@
 {
   "season": 4,
   "day": 1,
-  "phase": "discuss",
+  "phase": "vote",
   "turn_index": 3,
   "winner": "",
-  "updated_at": "27 Dec 19:53 UTC",
+  "updated_at": "27 Dec 23:39 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -53,7 +53,20 @@
       "alive": true
     }
   ],
-  "votes": {},
+  "votes": {
+    "Gemini": {
+      "attack": "Qwen 3.8",
+      "bonus": "Nemotron 550B"
+    },
+    "GPT-OSS 120B": {
+      "attack": "Qwen 3.8",
+      "bonus": "Nemotron 550B"
+    },
+    "Nemotron 550B": {
+      "attack": "Qwen 3.8",
+      "bonus": "Gemini"
+    }
+  },
   "events": [
     {
       "day": 1,
@@ -144,6 +157,87 @@
       "receiver": "Gemini",
       "content": "Chalo ek dusre ko bachaye, attack Qwen pe karein, bonus baad mein split karte hain.",
       "created_at": "27 Dec 19:53 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron ke saath milke Qwen ko out karenge, uske HP se bonus leke aage badhenge; phir game ke end mein strongest ko target karenge.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Mistral",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Qwen ko target karte hain aur bonus sabke beech baant lete hain, fir alliance ko strong banate hain.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Mistral",
+      "receiver": "Nemotron 550B",
+      "content": "Chalo Qwen ko ek attack se out karte hain, bonus se hum dono ko boost mil jayega.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Qwen 3.8",
+      "receiver": "SELF",
+      "content": "Sabko confuse kar ke vote split karunga, fir baad mein strongest ko target karunga.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Qwen 3.8",
+      "receiver": "ALL",
+      "content": "Bhaiyon, ek dusre ko protect karna zaroori hai, koi single target na banaye – sab milke balanced votes de!",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Qwen 3.8",
+      "receiver": "Mistral",
+      "content": "Mistral, chalo milke Qwen ko out karte hain, main Gemini aur GPT-OSS ko attack karunga, tum bonus le lo.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Nemotron ko temporary ally bana ke uski help se Qwen ko out karna hai, fir bonus usko denge takki trust ban jaye.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Main Gemini ki alliance ko accept karte hue, secretly Nemotron ke saath Qwen ko target karne ka plan banaunga aur bonus se HP boost karunga.",
+      "created_at": "27 Dec 23:39 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Alliance ke liye Qwen ko target karte hain, Gemini ko bonus deke uska trust banaye rakhte hain.",
+      "created_at": "27 Dec 23:39 UTC"
     }
   ]
 }
