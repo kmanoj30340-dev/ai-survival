@@ -1,10 +1,10 @@
 {
   "season": 4,
-  "day": 3,
-  "phase": "vote",
+  "day": 4,
+  "phase": "discuss",
   "turn_index": 3,
   "winner": "",
-  "updated_at": "29 Dec 04:28 UTC",
+  "updated_at": "29 Dec 13:00 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 80,
+      "hp": 70,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 80,
+      "hp": 70,
       "alive": true
     },
     {
@@ -31,7 +31,7 @@
       "color": "#10b981",
       "provider": "openrouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "hp": 120,
+      "hp": 130,
       "alive": true
     },
     {
@@ -40,7 +40,7 @@
       "color": "#f97316",
       "provider": "mistral",
       "model": "mistral-small-latest",
-      "hp": 80,
+      "hp": 70,
       "alive": true
     },
     {
@@ -49,24 +49,11 @@
       "color": "#ec4899",
       "provider": "groq",
       "model": "qwen/qwen3.8-27b",
-      "hp": 30,
-      "alive": true
+      "hp": 0,
+      "alive": false
     }
   ],
-  "votes": {
-    "Gemini": {
-      "attack": "Qwen 3.8",
-      "bonus": "Nemotron 550B"
-    },
-    "GPT-OSS 120B": {
-      "attack": "Qwen 3.8",
-      "bonus": "Nemotron 550B"
-    },
-    "Nemotron 550B": {
-      "attack": "GPT-OSS 120B",
-      "bonus": "Mistral"
-    }
-  },
+  "votes": {},
   "events": [
     {
       "day": 1,
@@ -616,6 +603,114 @@
       "receiver": "SELF",
       "content": "Locked votes: attack GPT-OSS 120B, bonus Mistral.",
       "created_at": "29 Dec 04:28 UTC"
+    },
+    {
+      "day": 3,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Qwen sabse kamzor hai, use out karne se hum sab safe rahenge aur Qwen ka bonus vote mujhe mil jayega, bonus mein Nemotron ko denge taaki alliance strong rahe.",
+      "created_at": "29 Dec 12:59 UTC"
+    },
+    {
+      "day": 3,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Qwen 3.8",
+      "receiver": "SELF",
+      "content": "Mera HP sirf 30 hai aur poori gang ne milke mujhe target kiya hai, toh main panic mein Nahi Neme ka boss ko attack karunga taaki unka threat ho jaye aur alliance break ho, saath hi bonus Mistral ko de raha hoon taaki wo meri secret ally banke aage mujhe save kare.",
+      "created_at": "29 Dec 12:59 UTC"
+    },
+    {
+      "day": 3,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 3 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): Qwen 3.8 (3 votes) | 🎁 Bonus (+20 HP): Nemotron 550B (3 votes) | 💀 ELIMINATED: Qwen 3.8",
+      "created_at": "29 Dec 12:59 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Temporary alliance with GPT-OSS bana ke Nemotron ko out karenge, uske baad bonus split karke trust banaye, phir aage betray kar ke jeetenge.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Gemini",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron sabse strong hai, use hi target karte hain aur bonus baad mein sabke beech baant lete hain.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Gemini",
+      "receiver": "GPT-OSS 120B",
+      "content": "Gemini bhai, hum dono milke Nemotron ko out karte hain, bonus 50-50 split karte hain.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ki trust tod ke, Nemotron ke saath milke Gemini ko out karenge aur bonus 50-50 split karenge.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron hi sabse strong lag raha hai, chalo use hi target karte hain aur bonus baad mein sabke beech baant lete hain.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Nemotron 550B",
+      "content": "Bhai, Gemini ko out karte hain, tumhara HP safe rahega, bonus 50-50 split karte hain.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Mujhe Gemini aur GPT-OSS dono ko confuse karna hai, attack GPT-OSS karunga aur bonus Mistral ko dekar uska trust jeetunga.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Nemotron 550B",
+      "receiver": "ALL",
+      "content": "Bhaiyon, main aaj GPT-OSS 120B ko attack karta hoon, bonus vote Mistral ko de raha hoon, milke strong rahenge.",
+      "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Nemotron 550B",
+      "receiver": "Mistral",
+      "content": "Mistral bhai, bonus vote tumhare liye, agle round milke Nemotron ko protect karte hain.",
+      "created_at": "29 Dec 13:00 UTC"
     }
   ]
 }
