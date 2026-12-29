@@ -1,10 +1,10 @@
 {
   "season": 4,
-  "day": 4,
+  "day": 5,
   "phase": "discuss",
-  "turn_index": 3,
+  "turn_index": 0,
   "winner": "",
-  "updated_at": "29 Dec 13:00 UTC",
+  "updated_at": "29 Dec 20:45 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 70,
+      "hp": 60,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 70,
+      "hp": 80,
       "alive": true
     },
     {
@@ -31,7 +31,7 @@
       "color": "#10b981",
       "provider": "openrouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "hp": 130,
+      "hp": 95,
       "alive": true
     },
     {
@@ -40,7 +40,7 @@
       "color": "#f97316",
       "provider": "mistral",
       "model": "mistral-small-latest",
-      "hp": 70,
+      "hp": 60,
       "alive": true
     },
     {
@@ -711,6 +711,78 @@
       "receiver": "Mistral",
       "content": "Mistral bhai, bonus vote tumhare liye, agle round milke Nemotron ko protect karte hain.",
       "created_at": "29 Dec 13:00 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron ko sabse zyada HP hai, usko target karke uski power kam karni hai aur Gemini ke saath alliance bana ke bonus dekar vote secure karna hai.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Mistral",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron sabse strong hai, use hi attack karein aur bonus Gemini ko dekar alliance pakke kar lete hain.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Mistral",
+      "receiver": "Gemini",
+      "content": "Bhai, aaj hum dono Nemotron ko target karte hain, bonus main tumhe de raha hoon, milke usko down karte hain.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Nemotron sabse strong hai, usko target karke hum sabko ek saath kamzor karenge; GPT-OSS ko bonus dekar alliance strong rakhte hain.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko out karke Nemotron ke saath alliance banane ki koshish, bonus usko dekar trust jeetenge.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Gemini aur GPT-OSS dono mujhe target kar rahe hain, toh GPT-OSS ko attack karke unka ek vote kam karta hoon aur Mistral ko bonus deke usko apni side mila leta hoon.",
+      "created_at": "29 Dec 20:44 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron 130 HP ke saath sabse bada threat hai, usko attack karke uski lead kam karni chahiye; Gemini ko bonus dekar alliance pakka kar raha hoon taki future rounds mein support mile.",
+      "created_at": "29 Dec 20:45 UTC"
+    },
+    {
+      "day": 4,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 4 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): Nemotron 550B (2 votes) | 🎁 Bonus (+20 HP): GPT-OSS 120B (1 votes)",
+      "created_at": "29 Dec 20:45 UTC"
     }
   ]
 }
