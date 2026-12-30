@@ -1,10 +1,10 @@
 {
   "season": 4,
-  "day": 6,
+  "day": 7,
   "phase": "vote",
-  "turn_index": 3,
+  "turn_index": 0,
   "winner": "",
-  "updated_at": "30 Dec 16:39 UTC",
+  "updated_at": "30 Dec 22:32 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 50,
+      "hp": 60,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 90,
+      "hp": 80,
       "alive": true
     },
     {
@@ -31,7 +31,7 @@
       "color": "#10b981",
       "provider": "openrouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "hp": 60,
+      "hp": 25,
       "alive": true
     },
     {
@@ -40,7 +40,7 @@
       "color": "#f97316",
       "provider": "mistral",
       "model": "mistral-small-latest",
-      "hp": 50,
+      "hp": 40,
       "alive": true
     },
     {
@@ -53,20 +53,7 @@
       "alive": false
     }
   ],
-  "votes": {
-    "Gemini": {
-      "attack": "Nemotron 550B",
-      "bonus": "GPT-OSS 120B"
-    },
-    "GPT-OSS 120B": {
-      "attack": "Nemotron 550B",
-      "bonus": "Gemini"
-    },
-    "Nemotron 550B": {
-      "attack": "GPT-OSS 120B",
-      "bonus": "Mistral"
-    }
-  },
+  "votes": {},
   "events": [
     {
       "day": 1,
@@ -1084,6 +1071,132 @@
       "receiver": "SELF",
       "content": "GPT-OSS 120B sabse bada threat hai 90 HP ke saath aur Day 3 se mujhe target karne ka plan bana raha tha, Mistral mera last ally hai toh usko bonus dekar 2v2 alliance pakka karta hoon.",
       "created_at": "30 Dec 16:39 UTC"
+    },
+    {
+      "day": 6,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron sabse bada threat hai, use out karna zaroori hai; Gemini ko bonus deke alliance pakka karte hain.",
+      "created_at": "30 Dec 22:31 UTC"
+    },
+    {
+      "day": 6,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 6 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): Nemotron 550B (3 votes) | 🎁 Bonus (+20 HP): Gemini (2 votes)",
+      "created_at": "30 Dec 22:31 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "GPT-OSS ke saath temporary alliance bana ke Nemotron ko out karenge, fir uske baad GPT-OSS ko hi target karenge.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Gemini",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron sabse kamzor hai, use hi attack karein; bonus baad mein hum sabke beech split karte hain.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Gemini",
+      "receiver": "GPT-OSS 120B",
+      "content": "Bhai, aaj Nemotron ko hi attack karte hain, bonus vote Gemini ko de do, fir aage milke plan banate hain.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Nemotron ko aaj hi out karna hai, phir Gemini ke saath alliance pakka karke aakhri daur jeetenge.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron sabse kamzor hai, use hi attack karein; bonus Gemini ko dekar alliance pakka karte hain.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Gemini",
+      "content": "Bhai, main bhi Nemotron ko attack kar raha hoon, bonus vote tumhare liye de raha hoon.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Main 25 HP par hoon, daily -10 ke baad 15 HP bachenge — attack vote mila toh eliminated. Gemini aur GPT-OSS khule aam mujhe target kar rahe hain, Mistral ne kal mujhe dhokha diya. Ab Mistral ko samjhana padega ki mere baad wo hi next target hai.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Nemotron 550B",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Gemini aur GPT-OSS milke mujhe hi target kar rahe hain — ye 2v1 conspiracy hai. Mere baad Mistral bhai tumhara number hai, socho zara.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Nemotron 550B",
+      "receiver": "Mistral",
+      "content": "Mistral bhai, main 25 HP par hoon, kal tumne mujhe attack kiya — agar main out hua toh Gemini aur GPT-OSS tumhe hi target karenge, aaj milke GPT-OSS ko attack karte hain.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron ko out kar ke Gemini ke saath pakka alliance banaun, phir GPT-OSS ko dhire-dhire eliminate karunga.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Mistral",
+      "receiver": "ALL",
+      "content": "Bhaiyon, Nemotron ko hi attack karo, bonus Gemini ko deke alliance pakka karte hain.",
+      "created_at": "30 Dec 22:32 UTC"
+    },
+    {
+      "day": 7,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Mistral",
+      "receiver": "Gemini",
+      "content": "Gemini bhai, bonus tumhe de raha hoon, aage milke GPT-OSS ko out karte hain.",
+      "created_at": "30 Dec 22:32 UTC"
     }
   ]
 }
