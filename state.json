@@ -1,10 +1,10 @@
 {
   "season": 4,
-  "day": 10,
-  "phase": "discuss",
-  "turn_index": 1,
+  "day": 11,
+  "phase": "vote",
+  "turn_index": 0,
   "winner": "",
-  "updated_at": "31 Dec 18:18 UTC",
+  "updated_at": "31 Dec 23:46 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 50,
+      "hp": 40,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 65,
+      "hp": 50,
       "alive": true
     },
     {
@@ -55,114 +55,6 @@
   ],
   "votes": {},
   "events": [
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "thought",
-      "sender": "Nemotron 550B",
-      "receiver": "SELF",
-      "content": "Gemini ke saath alliance banake Qwen ko target karenge, baad mein bonus share karenge.",
-      "created_at": "27 Dec 19:53 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "public",
-      "sender": "Nemotron 550B",
-      "receiver": "ALL",
-      "content": "Bhaiyon, ek joint alliance banate hain aur Qwen ko ek sath out karte hain, fir bonus sabke beech baant lete hain.",
-      "created_at": "27 Dec 19:53 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "dm",
-      "sender": "Nemotron 550B",
-      "receiver": "Gemini",
-      "content": "Chalo ek dusre ko bachaye, attack Qwen pe karein, bonus baad mein split karte hain.",
-      "created_at": "27 Dec 19:53 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "thought",
-      "sender": "Mistral",
-      "receiver": "SELF",
-      "content": "Nemotron ke saath milke Qwen ko out karenge, uske HP se bonus leke aage badhenge; phir game ke end mein strongest ko target karenge.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "public",
-      "sender": "Mistral",
-      "receiver": "ALL",
-      "content": "Bhaiyon, Qwen ko target karte hain aur bonus sabke beech baant lete hain, fir alliance ko strong banate hain.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "dm",
-      "sender": "Mistral",
-      "receiver": "Nemotron 550B",
-      "content": "Chalo Qwen ko ek attack se out karte hain, bonus se hum dono ko boost mil jayega.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "thought",
-      "sender": "Qwen 3.8",
-      "receiver": "SELF",
-      "content": "Sabko confuse kar ke vote split karunga, fir baad mein strongest ko target karunga.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "public",
-      "sender": "Qwen 3.8",
-      "receiver": "ALL",
-      "content": "Bhaiyon, ek dusre ko protect karna zaroori hai, koi single target na banaye – sab milke balanced votes de!",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "discuss",
-      "ev_type": "dm",
-      "sender": "Qwen 3.8",
-      "receiver": "Mistral",
-      "content": "Mistral, chalo milke Qwen ko out karte hain, main Gemini aur GPT-OSS ko attack karunga, tum bonus le lo.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "vote",
-      "ev_type": "thought",
-      "sender": "Gemini",
-      "receiver": "SELF",
-      "content": "Nemotron ko temporary ally bana ke uski help se Qwen ko out karna hai, fir bonus usko denge takki trust ban jaye.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "vote",
-      "ev_type": "thought",
-      "sender": "GPT-OSS 120B",
-      "receiver": "SELF",
-      "content": "Main Gemini ki alliance ko accept karte hue, secretly Nemotron ke saath Qwen ko target karne ka plan banaunga aur bonus se HP boost karunga.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
-    {
-      "day": 1,
-      "phase": "vote",
-      "ev_type": "thought",
-      "sender": "Nemotron 550B",
-      "receiver": "SELF",
-      "content": "Alliance ke liye Qwen ko target karte hain, Gemini ko bonus deke uska trust banaye rakhte hain.",
-      "created_at": "27 Dec 23:39 UTC"
-    },
     {
       "day": 1,
       "phase": "vote",
@@ -1404,6 +1296,114 @@
       "receiver": "GPT-OSS 120B",
       "content": "Bhai, bonus mujhe de de, main tera attack kar dunga, dono survive karenge.",
       "created_at": "31 Dec 18:18 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko attack kar ke tie banane se dono survive honge, aur uske low HP se aage usko out kar lenge.",
+      "created_at": "31 Dec 23:45 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Bhai, main Gemini ko attack karta hoon aur bonus bhi Gemini ko deta hoon.",
+      "created_at": "31 Dec 23:45 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Gemini",
+      "content": "Bhai, aaj bonus tumhe de raha hoon, lekin kal se main tumhe out kar dunga.",
+      "created_at": "31 Dec 23:45 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Locked votes: attack GPT-OSS 120B, bonus GPT-OSS 120B.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ke HP low hai, usko attack kar ke out kar sakte hain aur bonus de kar tie banaye rakhte hain taki dono survive ho sake.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 10,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 10 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): GPT-OSS 120B (1 votes) | 🎁 Bonus (+20 HP): GPT-OSS 120B (1 votes)",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "GPT-OSS ko convince karna hai ki wo Gemini ko bonus de, aur hum dono ek dusre ko attack karke net loss kam karein.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Gemini",
+      "receiver": "ALL",
+      "content": "Bhaiyon, aaj Gemini GPT-OSS ko attack karta hai aur bonus GPT-OSS ko dega; GPT-OSS bhi Gemini ko attack aur bonus Gemini ko dega, dono survive ho jaayenge.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Gemini",
+      "receiver": "GPT-OSS 120B",
+      "content": "Bhai, aaj ek dusre ko attack karte hain aur bonus exchange karte hain, taaki dono ka net loss kam ho aur kal tak bachein.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Aaj Gemini ko attack karo aur bonus exchange karo, taki Gemini kal hume bonus de aur phir agle din usko finish kar dunga.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Bhaiyon, aaj hum dono ek dusre ko attack karte hain aur bonus bhi exchange karte hain, dono survive ho jayenge.",
+      "created_at": "31 Dec 23:46 UTC"
+    },
+    {
+      "day": 11,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Gemini",
+      "content": "Bhai, aaj hum ek dusre ko attack karte hain, bonus exchange karte hain, kal tumhara bonus mujhe milega, phir main tujhe out kar dunga.",
+      "created_at": "31 Dec 23:46 UTC"
     }
   ]
 }
