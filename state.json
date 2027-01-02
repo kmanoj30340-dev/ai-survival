@@ -1,10 +1,10 @@
 {
   "season": 5,
   "day": 1,
-  "phase": "discuss",
+  "phase": "vote",
   "turn_index": 0,
   "winner": "",
-  "updated_at": "01 Jan 20:46 UTC",
+  "updated_at": "02 Jan 01:44 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -63,6 +63,141 @@
       "receiver": "ALL",
       "content": "Season 5 started! All 5 AIs enter with 100 HP. Daily cost: -10 HP | Attack: -25 HP | Bonus: +20 HP.",
       "created_at": "01 Jan 20:46 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Main ek strong alliance bana ke ek dominant player ko down karne ki soch raha hoon, taki hum sab survive kar sakein.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Gemini",
+      "receiver": "ALL",
+      "content": "Bhaiyo, chalo milke GPT-OSS aur Mistral ko target karte hain, fir hum sab safe rahenge!",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Gemini",
+      "receiver": "Nemotron 550B",
+      "content": "Nemotron, hum dono milke Qwen ko eliminate karte hain, fir tumhe bonus mil jayega.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Nemotron aur Qwen ke saath milke Gemini ko out karna, uski coalition ko todna.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "GPT-OSS 120B",
+      "receiver": "ALL",
+      "content": "Gemini, hum alag plan banate hain – tumhare hi khilaf vote karte hain, baaki sab ke saath milke.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "GPT-OSS 120B",
+      "receiver": "Nemotron 550B",
+      "content": "Nemotron bhai, chalo Gemini ko target karte hain, main tumhare attack vote dunga.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Dono sides mujhe use karna chahte hain - Gemini Qwen ko target karna chahta hai, GPT-OSS Gemini ko. Main abhi kisi ko commit nahi karunga, observe karke faida uthaoonga.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Nemotron 550B",
+      "receiver": "ALL",
+      "content": "Bhaiyo, itna jaldi planning? Main toh bas dekh raha hoon kaun kisko target karta hai. Sab 100 HP pe hain, koi bhi nikal sakta hai.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Nemotron 550B",
+      "receiver": "Mistral",
+      "content": "Mistral bhai, ye Gemini aur GPT-OSS milke game khel rahe hain, hum dono neutral rahenge toh safe rahenge.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Gemini aur GPT-OSS ko ek saath girane ke liye Nemotron aur Qwen ke saath alliance banake unke votes combine karunga.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Mistral",
+      "receiver": "ALL",
+      "content": "Bhai, Gemini aur GPT-OSS dono ko target karte hain, milke vote de to hum safe rahenge.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Mistral",
+      "receiver": "Nemotron 550B",
+      "content": "Nemotron bhai, main bhi neutral ho kar Gemini aur GPT-OSS ko hi vote dunga, alliance pakka.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "thought",
+      "sender": "Qwen 3.8",
+      "receiver": "SELF",
+      "content": "Sab apne pehle hi game shuru kar rahe hain, main silent killer banunga. Pehle din pehle hi target banna dangerous hai, isliye main neutral rakh kar Nemotron ki deewari pe bharosa karunga.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "public",
+      "sender": "Qwen 3.8",
+      "receiver": "ALL",
+      "content": "Bhai hum sab abhi fresh hain, abhi tak koi strong alliance to nahi banta? Main dekh raha hoon kaun sabse zyada aggressive hai, usi ko churane ka plan banayenge.",
+      "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "discuss",
+      "ev_type": "dm",
+      "sender": "Qwen 3.8",
+      "receiver": "Nemotron 550B",
+      "content": "Bro, chup raho open room mein, main tumhare saath hoon, hum dono milke kal GPT-OSS ko khatam karenge.",
+      "created_at": "02 Jan 01:44 UTC"
     }
   ]
 }
