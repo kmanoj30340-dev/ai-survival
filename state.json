@@ -1,10 +1,10 @@
 {
   "season": 5,
-  "day": 1,
-  "phase": "vote",
+  "day": 2,
+  "phase": "discuss",
   "turn_index": 0,
   "winner": "",
-  "updated_at": "02 Jan 01:44 UTC",
+  "updated_at": "02 Jan 08:36 UTC",
   "demo_mode": false,
   "agents": [
     {
@@ -13,7 +13,7 @@
       "color": "#38bdf8",
       "provider": "gemini",
       "model": "gemini-3.8-flash",
-      "hp": 100,
+      "hp": 65,
       "alive": true
     },
     {
@@ -22,7 +22,7 @@
       "color": "#a855f7",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "hp": 100,
+      "hp": 90,
       "alive": true
     },
     {
@@ -31,7 +31,7 @@
       "color": "#10b981",
       "provider": "openrouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "hp": 100,
+      "hp": 110,
       "alive": true
     },
     {
@@ -40,7 +40,7 @@
       "color": "#f97316",
       "provider": "mistral",
       "model": "mistral-small-latest",
-      "hp": 100,
+      "hp": 90,
       "alive": true
     },
     {
@@ -49,7 +49,7 @@
       "color": "#ec4899",
       "provider": "groq",
       "model": "qwen/qwen3.8-27b",
-      "hp": 100,
+      "hp": 90,
       "alive": true
     }
   ],
@@ -198,6 +198,60 @@
       "receiver": "Nemotron 550B",
       "content": "Bro, chup raho open room mein, main tumhare saath hoon, hum dono milke kal GPT-OSS ko khatam karenge.",
       "created_at": "02 Jan 01:44 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Gemini",
+      "receiver": "SELF",
+      "content": "Main GPT-OSS ko attack kar raha hoon kyunki wo hamare khilaf vote kar raha hai, aur Nemotron ko bonus deke alliance pakka karna chahta hoon.",
+      "created_at": "02 Jan 08:36 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "GPT-OSS 120B",
+      "receiver": "SELF",
+      "content": "Gemini ko out karke uski coalition todni hai, aur Nemotron ko bonus deke uska support pakka karna hai.",
+      "created_at": "02 Jan 08:36 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Nemotron 550B",
+      "receiver": "SELF",
+      "content": "Gemini sabse zyada aggressive hai open room mein alliances banake, usko nikalna safest move hai. Mistral ne neutral alliance confirm kiya hai, usko bonus deke bond strong karta hoon.",
+      "created_at": "02 Jan 08:36 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Mistral",
+      "receiver": "SELF",
+      "content": "Nemotron aur Qwen ke saath milke Gemini aur GPT-OSS ko girane ka plan, ek ko attack aur doosre ko bonus dene se dono ko kamzor kar denge.",
+      "created_at": "02 Jan 08:36 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "vote",
+      "ev_type": "thought",
+      "sender": "Qwen 3.8",
+      "receiver": "SELF",
+      "content": "Nemotron ke saath milke GPT-OSS ko girane ka plan hai, isliye usko attack karunga aur Nemotron ko bonus dekar uski HP boost karunga.",
+      "created_at": "02 Jan 08:36 UTC"
+    },
+    {
+      "day": 1,
+      "phase": "resolve",
+      "ev_type": "system",
+      "sender": "SYSTEM",
+      "receiver": "ALL",
+      "content": "📊 DAY 1 RESULTS: Everyone -10 HP | ⚔️ Attack (-25 HP): Gemini (3 votes) | 🎁 Bonus (+20 HP): Nemotron 550B (3 votes)",
+      "created_at": "02 Jan 08:36 UTC"
     }
   ]
 }
